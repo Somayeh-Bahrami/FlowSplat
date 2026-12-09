@@ -137,10 +137,11 @@ for this case.*
 **Real angiograms (pilot, `reports/step6.1.md`).** On public monoplane
 clinical angiograms (CADICA, 10 frames/s), the transport model runs in 2D
 along the traced LAD: contrast arrival time against position gives a
-plug-flow velocity. 4 of 7 videos give a clean arrival front; 3 of them fall
-in the rest range of 10 to 20 cm/s with a corrected TIMI frame count near
-the normal value of about 21. Uncalibrated (assumed 0.25 to 0.40 mm per
-pixel) and 2D only, so these are plausibility checks, not validation.
+plug-flow velocity. 4 of 7 videos give a clean arrival front; 3 of them
+overlap the rest range of 10 to 20 cm/s, and 2 have a corrected TIMI frame
+count near the normal value of about 21. Uncalibrated (assumed 0.25 to
+0.40 mm per pixel) and 2D only, so these are plausibility checks, not
+validation.
 
 ![Plug-flow fit on four CADICA angiograms](results/step6.1_cadica.png)
 
@@ -154,7 +155,7 @@ the slope gives the velocity.*
 - All quantitative results are on synthetic data. Real-angiogram evaluation
   is in progress: the pilot on CADICA is 2D only (monoplane, no 3D
   reconstruction), uncalibrated, and gives a clean arrival front on 4 of 7
-  left coronary videos, 3 of them in the rest range of 10 to 20 cm/s
+  left coronary videos, 3 of them overlapping the rest range of 10 to 20 cm/s
   (`reports/step6.1.md`).
 - The radius calibration factor k is learned per protocol and does not
   transfer to high noise, where flow error rises to 14 to 21 %.

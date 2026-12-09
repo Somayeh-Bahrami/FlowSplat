@@ -2,9 +2,9 @@
 
 Dates: Nov 2 to Nov 6, 2026 (plan); run Dec 9, 2026 on the M4. Status:
 **pilot done, preliminary.** The transport fit runs on real angiograms and
-gives a clean arrival front on 4 of 7 videos; 3 of these 4 are in the rest
-velocity range. Seed points and LAD identity still need verification by the
-author (see "Open checks").
+gives a clean arrival front on 4 of 7 videos; 3 of these 4 overlap the rest
+velocity range. The traced LADs were checked by the author, who corrected 3
+of the 4 paths (see "Seed check").
 
 Plan text: "If 4DRGS or PUNCH data arrived: run the full method and report
 quantitatively. Otherwise, CADICA (monoplane): select 5 to 10 LAD videos with
@@ -51,7 +51,8 @@ Where things run: everything on the M4 (`src/flowsplat/real/`, about 1 min).
    p32_v6, p24_v2, p42_v1.
 3. **Seeds.** Ostium, one or two waypoints and the distal LAD on the
    reference frame (half rise + 10 frames), placed by visual inspection of
-   the images (`src/flowsplat/real/seeds_v1.json`). Not yet verified.
+   the images (`src/flowsplat/real/seeds_v1.json`), then checked by the
+   author on the overlay figure (see "Seed check").
 4. **Pipeline** (`src/flowsplat/real/cadica.py`): vessel contrast = local
    Gaussian background minus intensity; centerline = minimal path on a
    Frangi vesselness cost through the seeds; kymograph with a +-15 px search
@@ -88,24 +89,39 @@ dropped (step 5).
 
 | Video | Accepted | u (px/s), 95 % interval | u (cm/s), 0.25 to 0.40 mm/px | Traced length (mm) | cTFC (frames) |
 |---|---|---|---|---|---|
-| p18_v5 | yes | 424 (401 to 451) | 10.6 to 17.0 | 126 to 202 | 17.6 |
-| p25_v12 | yes | 533 (497 to 569) | 13.3 to 21.3 | 130 to 208 | 25.2 |
-| p24_v2 | yes | 401 (391 to 412) | 10.0 to 16.0 | 157 to 250 | 20.8 |
-| p32_v6 | yes | 1283 (1199 to 1383) | 32.1 to 51.3 | 147 to 235 | 8.4 |
+| p18_v5 | yes | 604 (566 to 646) | 15.1 to 24.2 | 154 to 246 | 23.3 |
+| p25_v12 | yes | 369 (344 to 400) | 9.2 to 14.8 | 150 to 240 | 49.8 |
+| p24_v2 | yes | 401 (391 to 412) | 10.0 to 16.0 | 156 to 250 | 20.8 |
+| p32_v6 | yes | 1133 (1068 to 1199) | 28.3 to 45.3 | 160 to 256 | 11.2 |
 | p38_v7 | no | 6985 (4743 to 12299) | | | |
 | p42_v1 | no | 2969 (1749 to n.a.) | | | |
 | p15_v4 | no | no positive slope | | | |
 
 ![Step 6.1 accepted videos](../results/step6.1_cadica.png)
 
-- **Plausibility.** 3 of the 4 accepted videos give rest velocities inside
-  or at the edge of the 10 to 20 cm/s range (p18_v5, p24_v2, p25_v12), and
-  their cTFC (17.6, 20.8, 25.2) is near the normal 21 +- 3. Foreshortening
-  would raise the true velocity.
-- **p32_v6** is fast (32 to 51 cm/s, cTFC 8.4): outside the rest range.
-  Possible reasons, not resolved: the traced vessel is not the LAD, the
-  injection pushed the contrast faster than the blood, or the vessel is
-  hyperemic.
+- **Plausibility.** 3 of the 4 accepted videos give velocities inside or
+  overlapping the 10 to 20 cm/s rest range (p25_v12, p24_v2, p18_v5).
+  Foreshortening would raise the true velocity. cTFC is near the normal
+  21 +- 3 for p24_v2 (20.8) and p18_v5 (23.3). For p25_v12 it is 49.8: the
+  extended distal end is faint and its arrival times are late and scattered
+  (3.5 to 5 s, figure), and the TIMI count uses the last 10 % of the path,
+  so it is driven by this tail; the velocity fit (Theil-Sen over the whole
+  path) is less affected.
+- **p32_v6** is fast (28 to 45 cm/s, cTFC 11.2): outside the rest range,
+  also after the path correction, so a wrong vessel is unlikely. Possible
+  reasons, not resolved: the injection pushed the contrast faster than the
+  blood, or the vessel is hyperemic.
+
+### Seed check (author, Dec 9)
+
+The author marked corrections on the overlay figure of the first run:
+p18_v5, the start ran up a crossing vessel instead of coming from the left
+main (start moved to the left main, waypoint at row 90, col 240); p25_v12
+and p32_v6, the path stopped short of the distal LAD (end extended to
+row 498, col 358 and row 455, col 410); p24_v2 unchanged. The table above is
+after the correction. First run, before the check:
+p18_v5 10.6 to 17.0 cm/s, p25_v12 13.3 to 21.3, p32_v6 32.1 to 51.3,
+p24_v2 10.0 to 16.0.
 - **Rejected videos.** p38_v7: almost simultaneous arrival along the whole
   vessel; the vessels are faintly opacified before the main filling
   (residual contrast from an earlier injection). p42_v1: two groups of
@@ -119,7 +135,7 @@ dropped (step 5).
 |---|---|---|
 | One real-data figure | `results/step6.1_cadica.png` (4 videos) | Yes |
 | Short table | Table above | Yes |
-| Method runs and gives plausible values on real angiography | Runs on 7 of 7; clean front on 4; rest-range velocity and near-normal cTFC on 3 | Partly: preliminary until the open checks are done |
+| Method runs and gives plausible values on real angiography | Runs on 7 of 7; clean front on 4; rest-range velocity on 3, near-normal cTFC on 2 | Partly: preliminary until the open checks are done |
 
 **DoD: partly met (pilot). Fallback: not used.** The plan fallback ("If it
 fails on real data: synthetic-only paper with an honest limitations section;
@@ -128,8 +144,8 @@ held.
 
 ## Open checks
 
-1. The author verifies the seeds and that each traced vessel is the LAD
-   (ideally with a cardiologist), especially p32_v6.
+1. Seeds checked by the author (done, Dec 9); a check by a cardiologist
+   would still strengthen the LAD identification, especially p32_v6.
 2. Calibration: pixel spacing from the original DICOM headers, if the
    CADICA authors can share them, or a verified catheter size.
 3. A visual TIMI frame count by a human reader, for an independent check.
