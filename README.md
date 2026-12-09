@@ -160,7 +160,7 @@ for this case.*
 Setup and run instructions: `SETUP.md`. Quick check on a CPU:
 
 ```bash
-pip install numpy scipy torch nibabel scikit-image pytest
+pip install numpy scipy torch nibabel scikit-image pillow matplotlib pytest
 pytest -q
 ```
 
