@@ -126,6 +126,21 @@ reported:
 the calibrated 4DRGS geometry (dots); grey band: stenosis. Flow error 3.0 %
 for this case.*
 
+**Real angiograms (pilot, `reports/step6.1.md`).** On public monoplane
+clinical angiograms (CADICA, 10 frames/s), the transport model runs in 2D
+along the traced LAD: contrast arrival time against position gives a
+plug-flow velocity. 4 of 7 videos give a clean arrival front; 3 of them fall
+in the rest range of 10 to 20 cm/s with a corrected TIMI frame count near
+the normal value of about 21. Uncalibrated (assumed 0.25 to 0.40 mm per
+pixel) and 2D only, so these are plausibility checks, not validation.
+
+![Plug-flow fit on four CADICA angiograms](results/step6.1_cadica.png)
+
+*Each row is one patient. Left: frame with the traced LAD (red). Middle:
+contrast along the vessel over time (kymograph) with the detected arrival
+(cyan). Right: arrival time against position and the plug-flow fit (red);
+the slope gives the velocity.*
+
 ## Limitations
 
 - All quantitative results are on synthetic data. Real-angiogram evaluation
