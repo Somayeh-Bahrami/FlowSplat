@@ -1,0 +1,192 @@
+{
+  "fps": 10.0,
+  "mm_per_px_range": [
+    0.25,
+    0.4
+  ],
+  "ci_ratio_max": 1.5,
+  "min_arrival_frac": 0.7,
+  "videos": {
+    "p18_v5": {
+      "n_frames": 60,
+      "ref_frame": 22,
+      "n_pre_contrast_frames": 12,
+      "path_length_px": 504.0,
+      "path_length_mm_range": [
+        126.0,
+        201.60000000000002
+      ],
+      "arrival_points_used": 438,
+      "u_px_s": 424.2769440101718,
+      "u_px_s_95ci": [
+        400.51823017899466,
+        450.5226383454533
+      ],
+      "ci_ratio": 1.124849268768893,
+      "u_cm_s_range": [
+        10.606923600254294,
+        16.971077760406875
+      ],
+      "tfc_frames_30fps": 29.873648170525346,
+      "ctfc_lad": 17.572734217956086,
+      "transit_s": 0.9957882723508449,
+      "accepted": true
+    },
+    "p38_v7": {
+      "n_frames": 66,
+      "ref_frame": 21,
+      "n_pre_contrast_frames": 12,
+      "path_length_px": 473.0,
+      "path_length_mm_range": [
+        118.25,
+        189.20000000000002
+      ],
+      "arrival_points_used": 453,
+      "u_px_s": 6985.411840998233,
+      "u_px_s_95ci": [
+        4743.051942548567,
+        12299.172357691768
+      ],
+      "ci_ratio": 2.593092487003863,
+      "u_cm_s_range": [
+        174.63529602495584,
+        279.41647363992934
+      ],
+      "tfc_frames_30fps": 2.2145533234908887,
+      "ctfc_lad": 1.3026784255828758,
+      "transit_s": 0.07381844411636296,
+      "accepted": false
+    },
+    "p15_v4": {
+      "n_frames": 56,
+      "ref_frame": 18,
+      "n_pre_contrast_frames": 8,
+      "path_length_px": 644.0,
+      "path_length_mm_range": [
+        161.0,
+        257.6
+      ],
+      "arrival_points_used": 415,
+      "u_px_s": NaN,
+      "u_px_s_95ci": [
+        NaN,
+        NaN
+      ],
+      "ci_ratio": Infinity,
+      "u_cm_s_range": [
+        NaN,
+        NaN
+      ],
+      "tfc_frames_30fps": 7.907516572734103,
+      "ctfc_lad": 4.651480336902414,
+      "transit_s": 0.26358388575780345,
+      "accepted": false
+    },
+    "p25_v12": {
+      "n_frames": 63,
+      "ref_frame": 22,
+      "n_pre_contrast_frames": 11,
+      "path_length_px": 519.0,
+      "path_length_mm_range": [
+        129.75,
+        207.60000000000002
+      ],
+      "arrival_points_used": 410,
+      "u_px_s": 533.3758703074086,
+      "u_px_s_95ci": [
+        496.9433438476241,
+        569.246781931429
+      ],
+      "ci_ratio": 1.1454963407377383,
+      "u_cm_s_range": [
+        13.334396757685216,
+        21.335034812296346
+      ],
+      "tfc_frames_30fps": 42.85410662073146,
+      "ctfc_lad": 25.208298012194977,
+      "transit_s": 1.4284702206910487,
+      "accepted": true
+    },
+    "p32_v6": {
+      "n_frames": 50,
+      "ref_frame": 22,
+      "n_pre_contrast_frames": 17,
+      "path_length_px": 587.0,
+      "path_length_mm_range": [
+        146.75,
+        234.8
+      ],
+      "arrival_points_used": 572,
+      "u_px_s": 1282.7295989489126,
+      "u_px_s_95ci": [
+        1199.334539284014,
+        1382.6284330943695
+      ],
+      "ci_ratio": 1.1528296632895934,
+      "u_cm_s_range": [
+        32.06823997372281,
+        51.309183957956506
+      ],
+      "tfc_frames_30fps": 14.247569404394177,
+      "ctfc_lad": 8.380923179055399,
+      "transit_s": 0.4749189801464726,
+      "accepted": true
+    },
+    "p24_v2": {
+      "n_frames": 78,
+      "ref_frame": 25,
+      "n_pre_contrast_frames": 10,
+      "path_length_px": 626.0,
+      "path_length_mm_range": [
+        156.5,
+        250.4
+      ],
+      "arrival_points_used": 607,
+      "u_px_s": 401.0858043783341,
+      "u_px_s_95ci": [
+        390.9639187521651,
+        412.1863217409631
+      ],
+      "ci_ratio": 1.054282254629873,
+      "u_cm_s_range": [
+        10.027145109458353,
+        16.043432175133365
+      ],
+      "tfc_frames_30fps": 35.44255680495265,
+      "ctfc_lad": 20.848562826442738,
+      "transit_s": 1.1814185601650884,
+      "accepted": true
+    },
+    "p42_v1": {
+      "n_frames": 52,
+      "ref_frame": 23,
+      "n_pre_contrast_frames": 12,
+      "path_length_px": 506.0,
+      "path_length_mm_range": [
+        126.5,
+        202.4
+      ],
+      "arrival_points_used": 445,
+      "u_px_s": 2969.3513482480585,
+      "u_px_s_95ci": [
+        1749.1740895090072,
+        Infinity
+      ],
+      "ci_ratio": Infinity,
+      "u_cm_s_range": [
+        74.23378370620146,
+        118.77405392992235
+      ],
+      "tfc_frames_30fps": 12.133295971016851,
+      "ctfc_lad": 7.137232924127559,
+      "transit_s": 0.40444319903389503,
+      "accepted": false
+    }
+  },
+  "accepted": [
+    "p18_v5",
+    "p25_v12",
+    "p32_v6",
+    "p24_v2"
+  ]
+}

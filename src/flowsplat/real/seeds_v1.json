@@ -1,0 +1,10 @@
+{
+  "_note": "Step 6.1 LAD seed points (row, col) on the reference frame, ostium first. Placed by visual inspection of the filled frame; to be verified (ideally by a cardiologist). Reference frame = half-rise frame of the filling scan + 10.",
+  "p18_v5":  {"ref_frame": 22, "seeds": [[40, 250], [260, 370], [465, 420]]},
+  "p38_v7":  {"ref_frame": 21, "seeds": [[165, 130], [340, 365], [460, 380]]},
+  "p15_v4":  {"ref_frame": 18, "seeds": [[105, 110], [250, 380], [470, 385]]},
+  "p25_v12": {"ref_frame": 22, "seeds": [[42, 150], [300, 330], [420, 345]]},
+  "p32_v6":  {"ref_frame": 22, "seeds": [[150, 40], [240, 260], [330, 320], [410, 395]]},
+  "p24_v2":  {"ref_frame": 25, "seeds": [[95, 150], [250, 280], [445, 380]]},
+  "p42_v1":  {"ref_frame": 23, "seeds": [[125, 70], [100, 250], [170, 400], [250, 470]]}
+}

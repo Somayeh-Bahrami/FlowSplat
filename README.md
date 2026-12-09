@@ -6,7 +6,8 @@ angiography with transport-constrained 3D Gaussian splatting.
 Somayeh Bahrami, Georgia Institute of Technology. Advisor: Dr. Bo Zhu.
 
 **Status:** research code, synthetic evaluation complete. Evaluation on real
-angiograms and the manuscript are in progress.
+angiograms is in progress: a first 2D pilot on public monoplane angiograms
+(CADICA) is in `reports/step6.1.md`. The manuscript is in progress.
 
 ## Problem
 
@@ -127,8 +128,11 @@ for this case.*
 
 ## Limitations
 
-- All quantitative results are on synthetic data; real-angiogram evaluation
-  is in progress.
+- All quantitative results are on synthetic data. Real-angiogram evaluation
+  is in progress: the pilot on CADICA is 2D only (monoplane, no 3D
+  reconstruction), uncalibrated, and gives a clean arrival front on 4 of 7
+  left coronary videos, 3 of them in the rest range of 10 to 20 cm/s
+  (`reports/step6.1.md`).
 - The radius calibration factor k is learned per protocol and does not
   transfer to high noise, where flow error rises to 14 to 21 %.
 - The advantage over B1 is significant only at fast flow.
@@ -143,6 +147,7 @@ for this case.*
 |---|---|---|
 | `src/flowsplat/` | data generation, bolus simulation, rendering, model, transport fit, FFR, bifurcation, metrics | CPU (M4) and GPU |
 | `src/flowsplat/baselines/` | B1 to B4 | CPU and GPU |
+| `src/flowsplat/real/` | real-angiogram pilot (CADICA): 2D plug-flow transport fit, TIMI frame count | CPU (M4) |
 | `notebooks/` | marimo notebooks for the GPU runs, one per step | GPU (molab, RTX PRO 6000 Blackwell) |
 | `tests/` | pytest suite, CPU only | CPU |
 | `reports/` | per-step reports with protocols, numbers and decisions | |
