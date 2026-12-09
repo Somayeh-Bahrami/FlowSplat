@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "FlowSplat: Transport-Constrained Gaussian Splatting for Coronary Blood Flow and FFR from Dynamic X-ray Angiography"
+type: software
+authors:
+  - family-names: Bahrami
+    given-names: Somayeh
+    affiliation: Georgia Institute of Technology
+repository-code: "https://github.com/Somayeh-Bahrami/FlowSplat"
+license: MIT
+date-released: 2026-12-09
+keywords:
+  - gaussian splatting
+  - x-ray angiography
+  - coronary blood flow
+  - fractional flow reserve
+  - medical image reconstruction

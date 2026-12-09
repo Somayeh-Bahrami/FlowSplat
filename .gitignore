@@ -50,3 +50,7 @@ docs/papers/
 # Private planning documents (kept locally, not published)
 docs/*.docx
 docs/~$*
+
+# Manuscript drafts (kept private until submission)
+paper/sections/
+paper/*.tex

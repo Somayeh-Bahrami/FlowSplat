@@ -147,7 +147,7 @@ for this case.*
 | `tests/` | pytest suite, CPU only | CPU |
 | `reports/` | per-step reports with protocols, numbers and decisions | |
 | `results/` | result JSON files and figures | |
-| `paper/` | manuscript sections in progress | |
+| `paper/references.bib` | citations for the codes and papers used (the manuscript itself is in preparation and not public) | |
 | `REFERENCES.md` | source of every equation and design choice | |
 | `NEGATIVE_RESULTS.md` | what did not work | |
 | `docs/process/` | gate decisions, progress notes, out-of-scope ideas, and how the work was run | |
