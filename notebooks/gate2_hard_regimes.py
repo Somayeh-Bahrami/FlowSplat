@@ -1,6 +1,6 @@
 # Runs on: molab GPU (RTX Pro 6000 Blackwell). Not runnable on the M4 (TIGRE, 4DRGS).
 #
-# Gate 2 (held Oct 9, reports/gate2.md): hard-regime comparison of FlowSplat
+# Gate 2 (held Oct 9, docs/process/gate2.md): hard-regime comparison of FlowSplat
 # and baseline 1 (4DRGS + post-hoc TDC) on the 30 held-out test cases. Both
 # use the same 4DRGS reconstruction and radius calibration; only the flow
 # estimate differs (as in Step 4.1).
@@ -56,7 +56,7 @@ def _(Path, json, mo, os, sys):
     RES = FLOWSPLAT_DIR / "results"
     DRGS_DIR = WORK / "external" / "4DRGS"
     _k30 = json.loads((RES / "step2.1_geom_init_v30_4drgs_train15.json").read_text())["radius_scale_calib_median"]
-    REGIMES = {  # Gate 2 decision 3 (reports/gate2.md)
+    REGIMES = {  # Gate 2 decision 3 (docs/process/gate2.md)
         "views30": {"views": 30, "k": _k30, "setting": None, "tag": ""},
         "flow040": {"views": 60, "k": sw.K60, "setting": "flow_v0.40", "tag": "_g2_flow040"},
         "noise_high": {"views": 60, "k": sw.K60, "setting": "noise_high", "tag": "_g2_noise_high"},

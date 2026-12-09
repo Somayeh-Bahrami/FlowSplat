@@ -239,7 +239,7 @@ DoD).** The area bias matters for Q, see reports/step2.2.md run 5.
 
 The Step 2.1 method used from now on is the 4DRGS init (v2) with the
 radius multiplied by k = 1.086 (median rule, 15 training cases; see
-reports/gate1.md and reports/step2.2.md run 8). On the 20 validation cases
+docs/process/gate1.md and reports/step2.2.md run 8). On the 20 validation cases
 the uncalibrated v2 geometry passes the stricter rule on every case (lesion
 coverage 100 %, vessel coverage >= 97 %, radius MAE 0.056 to 0.197 mm,
 results/step2.1_geom_init_v60_4drgs_val20.json); after calibration the

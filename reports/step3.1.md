@@ -5,7 +5,7 @@ met** (sweep tables saved; FFR MAE 0.030 and accuracy 90 % at 0.80 on the
 20 validation cases, 60 views). Fallback: not needed.
 
 Plan DoD: "Sweep tables saved; FFR MAE and accuracy at 0.80 on validation set."
-Method for all runs: Gate 1 method (reports/gate1.md): 4DRGS init, radius x k
+Method for all runs: Gate 1 method (docs/process/gate1.md): 4DRGS init, radius x k
 (median rule on 15 training cases), Step 2.2 variant frozen.
 
 ## Where things run

@@ -46,3 +46,7 @@ docs/papers/
 .DS_Store
 .vscode/
 .idea/
+
+# Private planning documents (kept locally, not published)
+docs/*.docx
+docs/~$*

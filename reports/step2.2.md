@@ -308,7 +308,7 @@ Area ratio (before k) 0.80 to 0.93, mean 0.875, SD 0.040.
 
 ### Run 8 (final, Gate 1 method): 20 validation cases, Oct 6, repo `8c082c8`
 
-Gate 1 decisions (reports/gate1.md): 4DRGS init, k from the first case of
+Gate 1 decisions (docs/process/gate1.md): 4DRGS init, k from the first case of
 15 training patients with the median rule, variant frozen.
 
 **Calibration (15 training cases).** Area ratios 0.608 to 0.924; two

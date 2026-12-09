@@ -92,7 +92,7 @@ B1 and B2 use FlowSplat's geometry, so they differ from it only in how flow
 is estimated. Against B1 the margin is small and not significant at 60 views
 (17 of 30 cases better, Wilcoxon p = 0.52).
 
-**Hard regimes vs B1 (30 test cases each, `reports/gate2.md`):**
+**Hard regimes vs B1 (30 test cases each, `docs/process/gate2.md`):**
 
 | Regime | FlowSplat | B1 | Wilcoxon p |
 |---|---|---|---|
@@ -105,7 +105,7 @@ is estimated. Against B1 the margin is small and not significant at 60 views
 Y-bifurcations where the vessel tree was extracted; the other 4 (all with a
 short parent segment) failed extraction. The pre-registered primary variant,
 continuity plus a soft Murray-law prior, gave 6.3 %; continuity alone was
-chosen afterwards (Gate 2, `reports/gate2.md`), and all four variants are
+chosen afterwards (Gate 2, `docs/process/gate2.md`), and all four variants are
 reported:
 
 | Variant | Split error mean (median) |
@@ -150,6 +150,7 @@ for this case.*
 | `paper/` | manuscript sections in progress | |
 | `REFERENCES.md` | source of every equation and design choice | |
 | `NEGATIVE_RESULTS.md` | what did not work | |
+| `docs/process/` | gate decisions, progress notes, out-of-scope ideas, and how the work was run | |
 
 Setup and run instructions: `SETUP.md`. Quick check on a CPU:
 
