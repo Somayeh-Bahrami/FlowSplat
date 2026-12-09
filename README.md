@@ -69,6 +69,14 @@ Synthetic benchmark with ground truth, built on real coronary anatomy:
 - 40 Y-bifurcations (LAD + diagonal) for the bifurcation experiment
   (16 development, 24 test, `src/flowsplat/tree.py`).
 
+![One synthetic benchmark case](results/synthetic_case_121_0.png)
+
+*Validation case 121_0. Top: LAD geometry from ImageCAS with the inserted
+stenosis, its radius profile and ground truth, and the simulated contrast
+moving down the vessel. Bottom: rendered X-ray frames, the input to
+FlowSplat, as the contrast fills the vessel during the gantry rotation.
+Figure: `python -m flowsplat.fig_synthetic --case 121_0`.*
+
 ## Results
 
 All numbers are synthetic. Sources are the reports in `reports/` and the
