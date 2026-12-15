@@ -30,8 +30,9 @@ FlowSplat works in two stages.
    we extract the centerline and a half-maximum radius profile, scaled by a
    factor k = 1.086 calibrated on training cases only. The lumen is then
    represented by tube-aligned 3D Gaussians whose width gives the local area,
-   A = 2 pi sigma^2.
-2. **Flow.** With the geometry fixed, the contrast in every Gaussian follows
+   A = 2πσ^2
+   
+3. **Flow.** With the geometry fixed, the contrast in every Gaussian follows
    plug-flow transport,
 
    c_i(t) = C_in(t - tau_i),   tau_i = integral from 0 to s_i of A(s) / Q ds,
