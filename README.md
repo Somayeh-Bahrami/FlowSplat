@@ -35,7 +35,7 @@ FlowSplat works in two stages.
 3. **Flow.** With the geometry fixed, the contrast in every Gaussian follows
    plug-flow transport,
 
-   c_i(t) = C_in(t - tau_i),   tau_i = integral from 0 to s_i of A(s) / Q ds,
+   c_i(t)=C_(in)(t-τ_i), τ_i=∫_0^(s_i) (A(s))/Q ⅆs
 
    so each point sees the inlet curve C_in delayed by the upstream volume
    divided by Q. Projections are rendered with the R2-Gaussian X-ray
